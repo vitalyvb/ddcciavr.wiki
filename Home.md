@@ -1,17 +1,14 @@
-Introduction
-------------
+# Introduction
 
 This project implements the DDC/CI protocol and aims to provide a base to add this functionality to monitors that do not support it.
 
-Disclaimer
-------------
+# Disclaimer
 
 Standard disclaimer applies. You must know what you're doing and must have a experience in electronics. I take NO RESPONSIBILITY for any damages. There are NO WARRANTIES, etc., etc.
 
 Please don't do anything if you have no experience, this can be life-threatening.
 
-Project hardware
-------------
+# Project hardware
 
 The heart of the project is ATmega48. Other AVR MCUs can be used with minor code modifications, provided they have hardware TWI (I2C), PWM and some spare I/O pins. 4K flash or more is recommended.
 
@@ -34,17 +31,15 @@ LED1 binks shortly when one of the following happens:
 * brightness changed with either buttons or via DDC/CI;
 * current settings are written to the EEPROM;
 
-[[img src=schematics2.png alt=schematics]]
+![schematics](https://github.com/vitalyvb/ddcciavr/blob/stable-2/hw/schematics.png)
 
-Testing hardware
-------------
+# Testing hardware
 
 For testing purposes DDC bus can be connected to video card without monitor. For D-SUB, monitor presence must be emulated with 75 Ohm load on R, G, B lines.
 
 Here's simple I2C probe for LPT port: http://www.boichat.ch/nicolas/ddcci/method.html
 
-Real hardware
-------------
+# Real hardware
 
 Tested with Crossover 27Q monitor (green led driver with lower minimal brightness mod). See image for information about where connect to. No additional components required.
 
@@ -53,10 +48,9 @@ Demo videos:
 * http://www.youtube.com/watch?v=XETcPXUC0pM
 * http://www.youtube.com/watch?v=_TzaGlhl7Vo
 
-[[img src=crossmb.JPG alt=schematics]]
+![monitor board photo](https://github.com/vitalyvb/ddcciavr/blob/master/hw/crossmb.JPG)
 
-Software
-------------
+# Software
 
 Linux:
 
